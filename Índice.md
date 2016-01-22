@@ -7,12 +7,12 @@ Configuración Básica - Conceptos
 # Servidor de Aula
 Configuración Básica - Conceptos
 
-(LTSP Imágenes servidas por servidor de Aula)[https://iesextremadura.github.io/2016/01/18/LTSP-Images-servidas-por-Servidor-de-Aula.html]
+[LTSP Imágenes servidas por servidor de Aula](https://iesextremadura.github.io/2016/01/18/LTSP-Images-servidas-por-Servidor-de-Aula.html)
 
 # LTSP
 Configuración Básica - Conceptos
 
-(LTSP Imágenes servidas por servidor de Aula)[https://iesextremadura.github.io/2016/01/18/LTSP-Images-servidas-por-Servidor-de-Aula.html]
+[LTSP Imágenes servidas por servidor de Aula](https://iesextremadura.github.io/2016/01/18/LTSP-Images-servidas-por-Servidor-de-Aula.html)
 
 # Tareas rutinarias
 
