@@ -32,7 +32,7 @@ deb http://desarrollo.educarex.es/solointranet/wheezy/ wheezy linex
 
 deb http://www.deb-multimedia.org wheezy main non-free
 
-
+ 
 
 Hecho a través de puppet (ir a sección PUPPET)
 
