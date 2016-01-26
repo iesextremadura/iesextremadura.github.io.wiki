@@ -17,6 +17,20 @@ Configuración Básica - Conceptos
 
 [LTSP Imágenes servidas por servidor de Aula](https://iesextremadura.github.io/2016/01/18/LTSP-Images-servidas-por-Servidor-de-Aula.html)
 
+# WORKSTATION WHEEZY
+
+Nuevos repositorios después de instalar el nuevo servidor (hemos eliminado el mirror)
+Nuevo contenido del archivo /etc/apt/sources.list.d/repoLinex.list
+
+deb http://security.debian.org/ wheezy/updates main contrib non-free
+deb http://ftp.es.debian.org/debian/ stable main contrib non-free
+deb http://linex.educarex.es/wheezy/ wheezy linex
+deb http://desarrollo.educarex.es/solointranet/wheezy/ wheezy linex
+
+deb http://www.deb-multimedia.org wheezy main non-free
+
+
+
 # Tareas rutinarias
 
 # Scripts
