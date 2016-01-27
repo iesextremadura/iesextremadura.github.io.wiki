@@ -51,9 +51,7 @@ Pasos para añadir una tarea puppet:
 
 Creo la siguiente tarea (workstation-repoLinex.pp):
 
-```#Clase para cambiar los repositorios después de la instalación del nuevo servidor (sin mirror)
-
-class workstation-repoLinex {
+```class workstation-repoLinex {
 
 	file { "/etc/apt/sources.list.d/repoLinex.list":
 
