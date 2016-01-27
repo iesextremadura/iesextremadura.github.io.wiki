@@ -53,8 +53,6 @@ Creo la siguiente tarea (workstation-repoLinex.pp):
 
 ```#Clase para cambiar los repositorios después de la instalación del nuevo servidor (sin mirror)
 
-#Ismael Jiménez Vaquero 27/01/2016
-
 class workstation-repoLinex {
 
 	file { "/etc/apt/sources.list.d/repoLinex.list":
