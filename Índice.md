@@ -37,6 +37,15 @@ Hecho a través de puppet (ir a sección PUPPET)
 
 # PUPPET
 
+Pasos para añadir una tarea puppet:
+
+1.- Crear la tarea en un archivo.pp y colocarlo en /etc/puppet/manifests/classes/
+2.- Si tiene archivos auxiliares, colocarlos en /etc/puppet/files/
+3.- Añadir la tarea con un include "NombreDeLaTarea" en el correspondiente archivo. Por ejemplo, para los workstation wheezy, añadirlo en el archivo /etc/puppet/manifests/classes/especifica-workstation-wheezy.pp
+
+
+
+
 * Tarea cambiar repositorios WORKSTATION WHEEZY
 
 
