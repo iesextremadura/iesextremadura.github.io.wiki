@@ -51,7 +51,8 @@ Pasos para añadir una tarea puppet:
 
 Creo la siguiente tarea (workstation-repoLinex.pp):
 
-```class workstation-repoLinex {
+```
+class workstation-repoLinex {
 
 	file { "/etc/apt/sources.list.d/repoLinex.list":
 
@@ -61,7 +62,8 @@ Creo la siguiente tarea (workstation-repoLinex.pp):
 
 	}
 
-}```
+}
+```
 
 Añado a /etc/puppet/files/ el archivo repoLinex.list
 
