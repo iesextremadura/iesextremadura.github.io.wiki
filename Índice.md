@@ -7,6 +7,9 @@ Configuración Básica - Conceptos
 # SIATIC
 [Instrucciones puesta en marcha SIATIC - GDocs, Documento Colaborativo](https://docs.google.com/document/d/17lpxH8RlM5cRrEQoTyEhxcsh2Xt6v4N0MpxJ23BIKwk/edit)
 
+# INFOLAB
+[Instrucciones puesta en marcha INFOLAB - GDocs, Documento Colaborativo](https://docs.google.com/document/d/1AMTh1QWE3UYNyIdyqVvw_v4l15ES0rNnyHV6K0BVxsw/edit?usp=sharing)
+
 # Servidor de Aula
 Configuración Básica - Conceptos
 
