@@ -10,6 +10,10 @@ Configuración Básica - Conceptos
 # INFOLAB
 [Instrucciones puesta en marcha INFOLAB - GDocs, Documento Colaborativo](https://docs.google.com/document/d/1AMTh1QWE3UYNyIdyqVvw_v4l15ES0rNnyHV6K0BVxsw/edit?usp=sharing)
 
+# DOCUMENTO COLABORATIVO ADMINISTRACIONSI LTSP-XUBUNTU
+[Instrucciones ltsp-xubuntu - GDocs, Documento Colaborativo](https://docs.google.com/document/d/1TrS38zcE-7VquW_s-UWz9RmLygkAyZBaaLzKlSLY6QE/edit?usp=sharing)
+
+
 # Servidor de Aula
 Configuración Básica - Conceptos
 
