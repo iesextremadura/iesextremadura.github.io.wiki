@@ -10,7 +10,7 @@ Hay una serie de ficheros en esta carpeta, uno de ellos es 30_os-prober y por de
 Para hacer efectiva la entrada tan solo tenemos que cambiar el permiso y actualizar el grub.
 
 ```
-root@HPx360:/etc/grub.d# chmod +x 30_os-probe'
+root@HPx360:/etc/grub.d# chmod +x 30_os-probe
 
 root@HPx360:/etc/grub.d# update-grub
 ```
@@ -18,7 +18,7 @@ root@HPx360:/etc/grub.d# update-grub
 De esta manera la entrada de Ubuntu sale la primera y la de Windows la segunda, para cambiar el orden tan sólo tenemos que cambiar el número 30 por un número previo al de la entrada de linux
 
 ```
-root@HPx360:/etc/grub.d# mv 30_os-probe 08_os-probe'
+root@HPx360:/etc/grub.d# mv 30_os-probe 08_os-probe
 
 root@HPx360:/etc/grub.d# update-grub
 ```
