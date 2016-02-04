@@ -12,6 +12,7 @@
     * [Workstation](https://github.com/iesextremadura/iesextremadura.github.io/wiki#workstations)
 * Alumno
     * [LTSP](https://github.com/iesextremadura/iesextremadura.github.io/wiki#ltsp)
+    * [HP x360](https://github.com/iesextremadura/iesextremadura.github.io/wiki#hp-x360)
 
 
  
@@ -42,6 +43,7 @@ Configuración Básica - Conceptos
 
 # HP x360
 
+[Windows on HP x360](https://github.com/iesextremadura/iesextremadura.github.io/wiki/Windows-on-HP-x360)
 
 # WORKSTATION WHEEZY
 
