@@ -40,6 +40,9 @@ Configuración Básica - Conceptos
 
 [LTSP Imágenes servidas por servidor de Aula](https://iesextremadura.github.io/2016/01/18/LTSP-Images-servidas-por-Servidor-de-Aula.html)
 
+# HP x360
+
+
 # WORKSTATION WHEEZY
 
 [Workstation Wheezy](https://github.com/iesextremadura/iesextremadura.github.io/wiki/WORKSTATION-WHEEZY)
