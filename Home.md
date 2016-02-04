@@ -1,3 +1,14 @@
+* [Servidor Unificado](https://github.com/iesextremadura/iesextremadura.github.io/wiki#servidor-unificado)
+* [Servidores (NFS/LDAP)](https://github.com/iesextremadura/iesextremadura.github.io/wiki#servidores-nfsldap)
+* [SIATIC](https://github.com/iesextremadura/iesextremadura.github.io/wiki#siatic)
+* [InfoLab](https://github.com/iesextremadura/iesextremadura.github.io/wiki#infolab)
+* [Servidor de Aula](https://github.com/iesextremadura/iesextremadura.github.io/wiki#servidor-de-aula)
+* [Workstation](https://github.com/iesextremadura/iesextremadura.github.io/wiki#workstations)
+* [LTSP](https://github.com/iesextremadura/iesextremadura.github.io/wiki#ltsp)
+* [Puppet](https://github.com/iesextremadura/iesextremadura.github.io/wiki#puppet)
+* [Tareas Rutinarias](https://github.com/iesextremadura/iesextremadura.github.io/wiki#tareas-rutinarias)
+* [Scripts](https://github.com/iesextremadura/iesextremadura.github.io/wiki#scripts)
+
 # Servidor Unificado
 ¿Cómo se instala controlies?
 
@@ -10,10 +21,6 @@ Configuración Básica - Conceptos
 # INFOLAB
 [Instrucciones puesta en marcha INFOLAB - GDocs, Documento Colaborativo](https://docs.google.com/document/d/1AMTh1QWE3UYNyIdyqVvw_v4l15ES0rNnyHV6K0BVxsw/edit?usp=sharing)
 
-# DOCUMENTO COLABORATIVO ADMINISTRACIONSI LTSP-XUBUNTU
-[Instrucciones ltsp-xubuntu - GDocs, Documento Colaborativo](https://docs.google.com/document/d/1TrS38zcE-7VquW_s-UWz9RmLygkAyZBaaLzKlSLY6QE/edit?usp=sharing)
-
-
 # Servidor de Aula
 Configuración Básica - Conceptos
 
@@ -21,60 +28,18 @@ Configuración Básica - Conceptos
 
 # LTSP
 Configuración Básica - Conceptos
-
+[Instrucciones ltsp-xubuntu - GDocs, Documento Colaborativo](https://docs.google.com/document/d/1TrS38zcE-7VquW_s-UWz9RmLygkAyZBaaLzKlSLY6QE/edit?usp=sharing)
 [LTSP Imágenes servidas por servidor de Aula](https://iesextremadura.github.io/2016/01/18/LTSP-Images-servidas-por-Servidor-de-Aula.html)
 
 # WORKSTATION WHEEZY
 
-Nuevos repositorios después de instalar el nuevo servidor (hemos eliminado el mirror)
-Nuevo contenido del archivo /etc/apt/sources.list.d/repoLinex.list
+[Workstation Wheezy](https://github.com/iesextremadura/iesextremadura.github.io/wiki/WORKSTATION-WHEEZY)
 
-```deb http://security.debian.org/ wheezy/updates main contrib non-free```
-
-```deb http://ftp.es.debian.org/debian/ stable main contrib non-free```
-
-```deb http://linex.educarex.es/wheezy/ wheezy linex```
-
-```deb http://desarrollo.educarex.es/solointranet/wheezy/ wheezy linex```
-
-```deb http://www.deb-multimedia.org wheezy main non-free```
-
-Hecho a través de puppet (ir a sección PUPPET)
 
 
 # PUPPET
 
-Pasos para añadir una tarea puppet:
-
-1.- Crear la tarea en un archivo.pp y colocarlo en /etc/puppet/manifests/classes/
-
-2.- Si tiene archivos auxiliares, colocarlos en /etc/puppet/files/
-
-3.- Añadir la tarea con un include "NombreDeLaTarea" en el correspondiente archivo. Por ejemplo, para los workstation wheezy, añadirlo en el archivo /etc/puppet/manifests/classes/especifica-workstation-wheezy.pp
-
-
-
-* Tarea cambiar repositorios WORKSTATION WHEEZY
-
-Creo la siguiente tarea (workstation-repoLinex.pp):
-
-```
-class workstation-repoLinex {
-
-	file { "/etc/apt/sources.list.d/repoLinex.list":
-
-	owner => root, group => root, mode => 644,
-
-	source => "puppet://puppetinstituto/files/repoLinex.list",
-
-	}
-
-}
-```
-
-Añado a /etc/puppet/files/ el archivo repoLinex.list
-
-Añado la línea ```include "workstation-repoLinex"``` al archivo ```/etc/puppet/manifests/classes/especifica-workstation-wheezy.pp```
+[Añadir Tarea a Puppet](https://github.com/iesextremadura/iesextremadura.github.io/wiki/A%C3%B1adir-Tarea-a-Puppet)
 
 # Tareas rutinarias
 
