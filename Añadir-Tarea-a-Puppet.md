@@ -2,11 +2,11 @@
 
 Pasos para añadir una tarea puppet:
 
-1.- Crear la tarea en un archivo.pp y colocarlo en /etc/puppet/manifests/classes/
+1.- Crear la tarea en un `archivo.pp` y colocarlo en `/etc/puppet/manifests/classes/`
 
-2.- Si tiene archivos auxiliares, colocarlos en /etc/puppet/files/
+2.- Si tiene archivos auxiliares, colocarlos en `/etc/puppet/files/`
 
-3.- Añadir la tarea con un include "NombreDeLaTarea" en el correspondiente archivo. Por ejemplo, para los workstation wheezy, añadirlo en el archivo /etc/puppet/manifests/classes/especifica-workstation-wheezy.pp
+3.- Añadir la tarea con un include `NombreDeLaTarea` en el correspondiente archivo. Por ejemplo, para los workstation wheezy, añadirlo en el archivo `/etc/puppet/manifests/classes/especifica-workstation-wheezy.pp`
 
 
 
@@ -28,6 +28,6 @@ class workstation-repoLinex {
 }
 ```
 
-Añado a /etc/puppet/files/ el archivo repoLinex.list
+Añado a `/etc/puppet/files/` el archivo `repoLinex.list`
 
 Añado la línea ```include "workstation-repoLinex"``` al archivo ```/etc/puppet/manifests/classes/especifica-workstation-wheezy.pp```
