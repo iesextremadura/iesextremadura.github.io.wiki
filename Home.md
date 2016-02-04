@@ -28,7 +28,9 @@ Configuración Básica - Conceptos
 
 # LTSP
 Configuración Básica - Conceptos
+
 [Instrucciones ltsp-xubuntu - GDocs, Documento Colaborativo](https://docs.google.com/document/d/1TrS38zcE-7VquW_s-UWz9RmLygkAyZBaaLzKlSLY6QE/edit?usp=sharing)
+
 [LTSP Imágenes servidas por servidor de Aula](https://iesextremadura.github.io/2016/01/18/LTSP-Images-servidas-por-Servidor-de-Aula.html)
 
 # WORKSTATION WHEEZY
