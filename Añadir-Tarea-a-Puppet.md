@@ -8,7 +8,7 @@ Pasos para añadir una tarea puppet:
 
 
 
-* Tarea cambiar repositorios WORKSTATION WHEEZY
+# Tarea cambiar repositorios WORKSTATION WHEEZY
 
 Creo la siguiente tarea (workstation-repoLinex.pp):
 
