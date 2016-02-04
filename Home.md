@@ -1,13 +1,20 @@
-* [Servidor Unificado](https://github.com/iesextremadura/iesextremadura.github.io/wiki#servidor-unificado)
-* [Servidores (NFS/LDAP)](https://github.com/iesextremadura/iesextremadura.github.io/wiki#servidores-nfsldap)
-* [SIATIC](https://github.com/iesextremadura/iesextremadura.github.io/wiki#siatic)
-* [InfoLab](https://github.com/iesextremadura/iesextremadura.github.io/wiki#infolab)
-* [Servidor de Aula](https://github.com/iesextremadura/iesextremadura.github.io/wiki#servidor-de-aula)
-* [Workstation](https://github.com/iesextremadura/iesextremadura.github.io/wiki#workstations)
-* [LTSP](https://github.com/iesextremadura/iesextremadura.github.io/wiki#ltsp)
-* [Puppet](https://github.com/iesextremadura/iesextremadura.github.io/wiki#puppet)
-* [Tareas Rutinarias](https://github.com/iesextremadura/iesextremadura.github.io/wiki#tareas-rutinarias)
-* [Scripts](https://github.com/iesextremadura/iesextremadura.github.io/wiki#scripts)
+* Servidores
+    * [Servidor Unificado](https://github.com/iesextremadura/iesextremadura.github.io/wiki#servidor-unificado)
+    * [Servidores (NFS/LDAP)](https://github.com/iesextremadura/iesextremadura.github.io/wiki#servidores-nfsldap)
+* Tareas TIC
+    * [Tareas Rutinarias](https://github.com/iesextremadura/iesextremadura.github.io/wiki#tareas-rutinarias)
+    * [Puppet](https://github.com/iesextremadura/iesextremadura.github.io/wiki#puppet)
+    * [Scripts](https://github.com/iesextremadura/iesextremadura.github.io/wiki#scripts)
+* Profesor/Workstations
+    * [SIATIC](https://github.com/iesextremadura/iesextremadura.github.io/wiki#siatic)
+    * [InfoLab](https://github.com/iesextremadura/iesextremadura.github.io/wiki#infolab)
+    * [Servidor de Aula](https://github.com/iesextremadura/iesextremadura.github.io/wiki#servidor-de-aula)
+    * [Workstation](https://github.com/iesextremadura/iesextremadura.github.io/wiki#workstations)
+* Alumno
+    * [LTSP](https://github.com/iesextremadura/iesextremadura.github.io/wiki#ltsp)
+
+
+ 
 
 # Servidor Unificado
 ¿Cómo se instala controlies?
