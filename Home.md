@@ -57,4 +57,6 @@ Configuración Básica - Conceptos
 
 # Tareas rutinarias
 
+[Disponer de un Servidor Alternativo](Disponer de un servidor alternativo)
+
 # Scripts
