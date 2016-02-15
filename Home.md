@@ -66,3 +66,4 @@ Configuración Básica - Conceptos
 
 # FAQs
 
+[ControlIES problema con login](https://github.com/iesextremadura/iesextremadura.github.io/wiki/ControlIES-no-loguea-con-credenciales-correctas)
