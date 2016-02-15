@@ -55,6 +55,8 @@ Configuración Básica - Conceptos
 
 [Añadir Tarea a Puppet](https://github.com/iesextremadura/iesextremadura.github.io/wiki/A%C3%B1adir-Tarea-a-Puppet)
 
+[Instalar archivo .deb](https://github.com/iesextremadura/iesextremadura.github.io/wiki/Instalar-archivo-.deb)
+
 # Tareas rutinarias
 
 [Disponer de un Servidor Alternativo](Disponer de un servidor alternativo)
