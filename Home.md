@@ -5,7 +5,7 @@
     * [Tareas Rutinarias](https://github.com/iesextremadura/iesextremadura.github.io/wiki#tareas-rutinarias)
     * [Puppet](https://github.com/iesextremadura/iesextremadura.github.io/wiki#puppet)
     * [Scripts](https://github.com/iesextremadura/iesextremadura.github.io/wiki#scripts)
-* FAQs
+* FAQs (https://github.com/iesextremadura/iesextremadura.github.io/wiki#faqs)
 * Profesor/Workstations
     * [SIATIC](https://github.com/iesextremadura/iesextremadura.github.io/wiki#siatic)
     * [InfoLab](https://github.com/iesextremadura/iesextremadura.github.io/wiki#infolab)
