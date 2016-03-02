@@ -19,7 +19,7 @@
  
 
 # Servidor Unificado
-¿Cómo se instala controlies?
+[¿Cómo se instala controlies? Repo manumora/controlies](https://github.com/manumora/controlies/wiki/Instalacion-en-servidores)
 
 # Servidores (NFS/LDAP)
 Configuración Básica - Conceptos
