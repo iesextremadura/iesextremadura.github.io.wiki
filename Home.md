@@ -44,6 +44,8 @@ Configuración Básica - Conceptos
 
 # HP x360
 
+[Documento Colaborativo Portátiles HPx360](https://docs.google.com/document/d/10AuamIbIpLpjidl5vvLsqMwcy_QXMfvkYFi9hdggSo8/edit?pref=2&pli=1)
+
 [Windows on HP x360](https://github.com/iesextremadura/iesextremadura.github.io/wiki/Windows-on-HP-x360)
 
 # WORKSTATION WHEEZY
