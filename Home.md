@@ -19,6 +19,8 @@
  
 
 # Servidor Unificado
+[Documento Setup servidor](https://github.com/iesextremadura/iesextremadura.github.io/wiki/files/servidor.pdf)
+
 [¿Cómo se instala controlies? Repo manumora/controlies](https://github.com/manumora/controlies/wiki/Instalacion-en-servidores)
 
 # Servidores (NFS/LDAP)
