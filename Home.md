@@ -70,6 +70,7 @@ Configuración Básica - Conceptos
 
 [Ping Masivo - bulkping Bash (Gist)](https://gist.github.com/raultm/31e3d77e6e919bebb7dee5b6d648cf3a) 
 # FAQs
+[Puppetlast by algodelinux(Esteban Navas)](https://github.com/algodelinux/puppetlast/blob/master/puppetlast)
 
 [ControlIES problema con login](https://github.com/iesextremadura/iesextremadura.github.io/wiki/ControlIES-no-loguea-con-credenciales-correctas)
 
