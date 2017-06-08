@@ -14,7 +14,7 @@
 * Alumno
     * [LTSP](https://github.com/iesextremadura/iesextremadura.github.io/wiki#ltsp)
     * [HP x360](https://github.com/iesextremadura/iesextremadura.github.io/wiki#hp-x360)
-* Impresoras Centro (https://github.com/iesextremadura/iesextremadura.github.io/wiki#impresoras)
+* Impresoras Centro(https://github.com/iesextremadura/iesextremadura.github.io/wiki#impresoras)
 
  
 
