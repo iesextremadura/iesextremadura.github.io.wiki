@@ -14,7 +14,7 @@
 * Alumno
     * [LTSP](https://github.com/iesextremadura/iesextremadura.github.io/wiki#ltsp)
     * [HP x360](https://github.com/iesextremadura/iesextremadura.github.io/wiki#hp-x360)
-
+* Impresoras Centro (https://github.com/iesextremadura/iesextremadura.github.io/wiki#impresoras)
 
  
 
@@ -76,3 +76,6 @@ Configuración Básica - Conceptos
 [Averiguar IP sabiendo la MAC](https://github.com/iesextremadura/iesextremadura.github.io/wiki/Averiguar-IP-sabiendo-la-MAC)
 
 [Averiguar MAC sabiendo la ip](https://github.com/iesextremadura/iesextremadura.github.io/wiki/Averiguar-MAC-sabiendo-IP)
+
+# Impresoras
+[Impresora HP OfficeJet Pro X476dw MFP](https://gist.github.com/raultm/f4aac60fcbbef10400d025bddc8b05a2)
